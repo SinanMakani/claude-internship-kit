@@ -36,7 +36,7 @@ Rules:
 - Copy facts faithfully. Split compound bullets into separate facts. Keep every number exactly as written.
 - Don't upgrade wording ("helped with" must not become "led").
 - Under each entry, list the skills it *evidences*. This is what makes tailoring fast later.
-- At the bottom, add a **"Gaps to ask about"** list: vague bullets with no scale or result ("worked on suspension design": what part? what tool? any number?). You'll ask about the top few in step 3.
+- At the bottom, add a **"Gaps to ask about"** list: vague bullets with no scale or result ("helped with lab experiments": which tests? what equipment? any number?). You'll ask about the top few in step 3.
 
 ## 3. Ask the student (one message, short)
 

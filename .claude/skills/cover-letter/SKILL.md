@@ -37,10 +37,9 @@ Dear <Company> Hiring Team,                    ← a named person only if the po
    work in a professional team.
 
 ¶4 LOGISTICS + CLOSE (2–3 sentences)
-   Work authorization (only if it helps: e.g. "I am a U.S. citizen" for roles that need it),
-   availability ("available full time on site for 12 weeks starting late May 2027"), and
-   location flexibility, naming the company's sites when relevant. Thanks, and that they'd
-   welcome a conversation.
+   Work authorization (only if it helps, e.g. when the posting requires it), availability
+   (exact dates and length from the profile), and location flexibility, naming the company's
+   sites when relevant. Thanks, and that they'd welcome a conversation.
 
 Sincerely,
 <Name>
