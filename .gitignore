@@ -1,0 +1,12 @@
+# Your personal files never leave your computer
+my-info/*
+!my-info/README.md
+!my-info/profile.example.md
+applications/
+
+# Office lock files and Python cache
+~$*
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
